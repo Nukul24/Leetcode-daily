@@ -1,28 +1,27 @@
 
 # LeetCode Daily
 
-Welcome to my daily Data Structures and Algorithms (DSA) practice repository.
+This repository contains my daily LeetCode practice using Python 3.
 
-I solve one LeetCode problem daily using Python 3 to improve my problem-solving and coding skills.
+I'm solving problems regularly to get better at DSA, understand different approaches, and improve my coding skills.
 
 ## Language
 - Python 3
 
-## Topics
-- Arrays
-- Strings
+## Topics I'm Practicing
+- Arrays & Strings
 - Hash Maps
 - Two Pointers
 - Linked Lists
-- Stack and Queue
+- Stack & Queue
 - Binary Search
 - Trees
 - Dynamic Programming
 
-## Daily Practice
-I upload my solutions with problem explanations and approaches as I solve them.
+## My Goal
+- Practice LeetCode every day.
+- Understand the logic behind each problem.
+- Learn different ways to solve problems.
+- Stay consistent and keep improving.
 
-## Goal
-- Solve one problem every day.
-- Improve problem-solving skills.
-- Build consistency.
+I'll keep adding my solutions as I progress.
