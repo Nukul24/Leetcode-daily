@@ -2,7 +2,7 @@
 
 I'm solving one LeetCode problem daily using Python 3.
 
-I started this to stay consistent with DSA, not just prepare for interviews.
+I started this to stay consistent with DSA.
 
 ## What I'm Focusing On
 
